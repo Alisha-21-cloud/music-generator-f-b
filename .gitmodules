@@ -1,3 +1,6 @@
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/Alisha-21-cloud/music-generator.git
+[submodule "backend/ACE-Step"]
+	path = backend/ACE-Step
+	url = https://github.com/Alisha-21-cloud/ACE-Step.git
