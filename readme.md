@@ -141,20 +141,6 @@ pip install modal
 modal setup  # Follow authentication prompts
 ```
 
-#### Set Backend Environment Variables
-Create a `.env` file in the backend directory:
-```env
-# AWS S3 Configuration
-AWS_ACCESS_KEY_ID=your_aws_access_key
-AWS_SECRET_ACCESS_KEY=your_aws_secret_key
-S3_BUCKET_NAME=your_s3_bucket_name
-AWS_REGION=your_aws_region
-
-# Modal Configuration
-MODAL_TOKEN_ID=your_modal_token_id
-MODAL_TOKEN_SECRET=your_modal_token_secret
-```
-
 #### Deploy Backend to Modal
 ```bash
 modal deploy main.py
