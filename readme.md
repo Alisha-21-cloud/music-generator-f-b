@@ -195,7 +195,7 @@ npx prisma migrate dev
 npm run dev
 ```
 
-Visit [http://localhost:3000](http://localhost:3000) to see the application.
+Visit [music-generator-six.vercel.app](music-generator-six.vercel.app) to see the application.
 
 ## 📖 API Documentation
 
